@@ -10,6 +10,53 @@
 
 ### Graph Server
 
+Input format:
+
+* edgeList
+
+```
+format: sourceId,destinationId,edgeTypeId
+1,2,1
+1,2553,671
+1,3,2
+1,3850286,671
+1,5,3
+```
+
+* nodeList
+
+```
+format: nodeId \t node_title
+4743012 Sarotti
+4743011 Royal_Aberdeen_Golf_Club
+4743010 BASIC-11
+4743009 Multi-user_BASIC
+4743007 NetBeans_BlueJ_Edition
+4743006 1552_Bessel
+4743000 Dance_till_Tomorrow__ova__1
+4742998 1984–85_Yugoslav_Second_League
+4742997 Neale_Porter
+4742996 Richard_Challenger
+4742994 Benjamin_Roberts_(governor)
+4742991 2010_Iran_Futsal's_2nd_Division
+```
+
+* edgeTypeList
+
+```
+format: edgetypeId \t title
+670     show
+669     organSystem
+667     capitalCountry
+665     previousMission
+663     booster
+662     boilerPressure
+666     nextMission
+659     winterAppearances
+657     rightChild
+656     aircraftHelicopterObservation
+```
+
 ### Client
 
 Please use `socat` as the client or you can implement your own client since the `gbserver` is based on standard Unix socket.
